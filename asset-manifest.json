@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/pocket/static/css/main.7a4ab216.css",
+    "main.js": "/pocket/static/js/main.cefd7b97.js",
+    "static/media/Banner.png": "/pocket/static/media/Banner.051c5dd6cf08bd17366f.png",
+    "index.html": "/pocket/index.html",
+    "main.7a4ab216.css.map": "/pocket/static/css/main.7a4ab216.css.map",
+    "main.cefd7b97.js.map": "/pocket/static/js/main.cefd7b97.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7a4ab216.css",
+    "static/js/main.cefd7b97.js"
+  ]
+}
